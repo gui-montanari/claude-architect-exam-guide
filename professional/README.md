@@ -85,6 +85,7 @@ Vibes-Based Evaluation · Compliance-as-Afterthought.
 | Path | Contents |
 |---|---|
 | [`study-materials/`](study-materials/) | Official **CCAR-P Exam Guide** PDF (blueprint, objectives, sample questions) |
+| [`STUDY_REPORT.md`](STUDY_REPORT.md) | Modular **master study dashboard** with per-objective checklists, evidence gates, capstone, progress tracking, and final readiness audit |
 | [`claude-skills/`](claude-skills/examprep-guide-skill.md) | `ccar-p-examprep-coach` — a slash-command study coach across all 7 domains (`/diagnostic`, `/mock`, `/drill 1–7`) |
 | [`prepare-with-prompts/`](prepare-with-prompts/prompt-based-learning.md) | Three copy-paste Claude Project prompts: **Learning**, **Practice**, **Mock Test** (with a trade-off focus) |
 
